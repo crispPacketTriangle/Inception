@@ -1,0 +1,14 @@
+*.log
+*.tmp
+*.swp
+docker-compose.override.yml
+*.pid
+*.sock
+*.pid.lock
+**/Dockerfile.*
+**/.dockerignore
+**/.docker/
+*.swp
+*.swo
+*.bak
+*.tmp
